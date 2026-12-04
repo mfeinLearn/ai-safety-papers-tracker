@@ -18,7 +18,7 @@ Check the boxes as you read each paper. Source: [alignment.anthropic.com/2025/re
 - [x] [Situational Awareness](summaries/2407.04694-situational-awareness.md)
 - [x] [Interpreting the Second-Order Effects of Neurons in CLIP](summaries/2406.04341-auditing-searches.md)
 - [x] [Chain-of-Thought Prompting (Wei et al., 2022)](summaries/2201.11903-chain-of-thought.md)
-- [ ] [Binder et al., 2024 – Introspection](summaries/2410.13787-binder-et-al-2024.md)
+- [x] [Binder et al., 2024 – Introspection](summaries/2410.13787-binder-et-al-2024.md)
 - [ ] [Chen et al., 2024 – Introspection](summaries/2403.10949-chen-et-al-2024.md)
 - [ ] [Ghandeharioun et al., 2024 – Introspection](summaries/2401.06102-ghandeharioun-et-al-2024.md)
 - [ ] [Zhuang et al., 2024 – Introspection](summaries/2410.05629-zhuang-et-al-2024.md)
